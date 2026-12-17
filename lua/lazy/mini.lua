@@ -34,42 +34,12 @@ return {
                     "fzf",
                     "help",
                     "ministarter",
-                    "notify",
                     "oil",
                     "oil_preview"
                 },
                 callback = function()
                     vim.b.miniindentscope_disable = true
                 end,
-            })
-        end
-    },
-    {
-        "mini.notify",
-        event = "DeferredUIEnter",
-        after = function()
-            require("mini.notify").setup({
-                content = {
-                    format = function(notif)
-                        if notif.data.source == 'lsp_progress' then return notif.msg end
-                        return MiniNotify.default_format(notif)
-                    end,
-                },
-                lsp_progress = { duration_last = 2000 },
-                window = {
-                    config = function()
-                        local has_statusline = vim.o.laststatus > 0
-                        local pad = vim.o.cmdheight + (has_statusline and 1 or 0)
-                        return {
-                            anchor = 'SE',
-                            row = vim.o.lines - pad,
-                            col = vim.o.columns,
-                            border = 'none',
-                        }
-                    end,
-                    winblend = 100,
-                    max_width_share = 0.35,
-                },
             })
         end
     },

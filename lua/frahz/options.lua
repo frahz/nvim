@@ -20,6 +20,12 @@ opt.hlsearch = true
 -- [[ misc ]]
 opt.swapfile = false
 
+-- [[ notifications ]]
+opt.messagesopt:append("timeout:4000")
+require("vim._core.ui2").enable({
+    msg = { targets = "msg" },
+})
+
 -- [[ indent ]]
 opt.list = true
 opt.listchars = {
