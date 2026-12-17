@@ -28,7 +28,11 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
 
 vim.diagnostic.config({
-    virtual_text = false,
+    virtual_text = true,
+    virtual_lines = {
+        current_line = true,
+        overflow = "wrap",
+    },
     signs = {
         text = {
             [vim.diagnostic.severity.ERROR] = "●",
@@ -37,7 +41,7 @@ vim.diagnostic.config({
             [vim.diagnostic.severity.HINT] = "●",
         },
     },
-    update_in_insert = false,
+    update_in_insert = true,
     underline = true,
     severity_sort = true,
     float = {

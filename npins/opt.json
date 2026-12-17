@@ -234,19 +234,6 @@
       "url": "https://github.com/hiphish/rainbow-delimiters.nvim/archive/65734f76783705255d9ede8a6e4692e1572801a5.tar.gz",
       "hash": "sha256-sqACdZb8tVanQh8+JKQhOS2wPMxxxWNtIID5lKRj1Lc="
     },
-    "tiny-inline-diagnostic.nvim": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "rachartier",
-        "repo": "tiny-inline-diagnostic.nvim"
-      },
-      "branch": "main",
-      "submodules": false,
-      "revision": "02804864ff560cf99be11ba4e5a0a7ef62f8593b",
-      "url": "https://github.com/rachartier/tiny-inline-diagnostic.nvim/archive/02804864ff560cf99be11ba4e5a0a7ef62f8593b.tar.gz",
-      "hash": "sha256-6j29IJ7MtqCzz56ZKSB30js9fcfOZGBDN0MBEqYOpiU="
-    },
     "typst-preview.nvim": {
       "type": "Git",
       "repository": {
