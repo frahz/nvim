@@ -11,10 +11,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v2.12.2",
-      "revision": "74194977d829b0d2de9a1514060114b568f6fdba",
-      "url": "https://api.github.com/repos/lumen-oss/lz.n/tarball/refs/tags/v2.12.2",
-      "hash": "sha256-YP8jlE71i/MuF11jsJUNIgojfKpekoSmMlWkKZj+GjQ="
+      "version": "v3.2.1",
+      "revision": "21f53dc92baea7875cc4b6dd4e63a265e38b47d4",
+      "url": "https://api.github.com/repos/lumen-oss/lz.n/tarball/refs/tags/v3.2.1",
+      "hash": "sha256-WQlRVHUT5PNX0MaQRT0c4oXWb81ZVACXVQGE6Y7X6yg="
     },
     "nvim-lspconfig": {
       "type": "Git",
@@ -25,9 +25,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "9ccd58a7949091c0cc2777d4e92a45a209c808c1",
-      "url": "https://github.com/neovim/nvim-lspconfig/archive/9ccd58a7949091c0cc2777d4e92a45a209c808c1.tar.gz",
-      "hash": "sha256-t8iFoSJGODxHhxZbg2kUapNKUHK08IjCfeafGEDO28g="
+      "revision": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
+      "url": "https://github.com/neovim/nvim-lspconfig/archive/6658acf2ccc5234cc779207df69e0c82abb6b5f4.tar.gz",
+      "hash": "sha256-7IMGECXlBc6icomhfLHE7F5yf/faQCVDVwqWwcHxWQI="
     },
     "plenary.nvim": {
       "type": "Git",
@@ -38,10 +38,10 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "b9fd5226c2f76c951fc8ed5923d85e4de065e509",
-      "url": "https://github.com/nvim-lua/plenary.nvim/archive/b9fd5226c2f76c951fc8ed5923d85e4de065e509.tar.gz",
-      "hash": "sha256-9Un7ekhBxcnmFE1xjCCFTZ7eqIbmXvQexpnhduAg4M0="
+      "revision": "74b06c6c75e4eeb3108ec01852001636d85a932b",
+      "url": "https://github.com/nvim-lua/plenary.nvim/archive/74b06c6c75e4eeb3108ec01852001636d85a932b.tar.gz",
+      "hash": "sha256-nkfETDkPiE+Kd2BWYZijgUp9bP8RgFwRmvqJz2BMuq4="
     }
   },
-  "version": 7
+  "version": 8
 }

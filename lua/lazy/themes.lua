@@ -8,7 +8,7 @@ return {
                 flavour = "mocha",
                 no_italic = true,
                 lsp_styles = { inlay_hints = { background = false } },
-                integrations = { blink_cmp = true },
+                integrations = { blink_cmp = true, rainbow_delimiters = true },
             })
             vim.cmd.colorscheme("catppuccin-nvim")
         end

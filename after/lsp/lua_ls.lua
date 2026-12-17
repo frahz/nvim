@@ -11,7 +11,7 @@ return {
                 arrayIndex = "Disable",
             },
             workspace = {
-                library = {},
+                library = { vim.env.VIMRUNTIME },
                 checkThirdParty = false,
             },
             telemetry = {

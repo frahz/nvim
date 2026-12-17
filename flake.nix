@@ -122,6 +122,7 @@
               pkgs.fd
               pkgs.fzf
               pkgs.ripgrep
+              pkgs.tree-sitter
             ];
           };
 

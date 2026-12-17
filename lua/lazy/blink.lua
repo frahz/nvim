@@ -2,9 +2,6 @@ return {
     {
         "blink.cmp",
         event = "DeferredUIEnter",
-        before = function()
-            LZN.trigger_load("lazydev.nvim")
-        end,
         after = function()
             require("blink.cmp").setup({
                 signature = { enabled = true, window = { border = "single" } },
@@ -32,14 +29,7 @@ return {
                     ["<C-f>"] = { "scroll_documentation_down", "fallback" },
                 },
                 sources = {
-                    default = { "lazydev", "lsp", "buffer", "snippets", "path", "omni" },
-                    providers = {
-                        lazydev = {
-                            name = "LazyDev",
-                            module = "lazydev.integrations.blink",
-                            score_offset = 100,
-                        },
-                    },
+                    default = { "lsp", "buffer", "snippets", "path", "omni" },
                 },
                 fuzzy = {
                     implementation = "rust",

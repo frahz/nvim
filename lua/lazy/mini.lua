@@ -1,7 +1,7 @@
 return {
     {
         "mini.ai",
-        event = "BufAdd",
+        event = { "BufRead", "BufNewFile" },
         after = function()
             require("mini.ai").setup()
         end
@@ -62,7 +62,7 @@ return {
                         return MiniNotify.default_format(notif)
                     end,
                 },
-                lsp_progess = { duration_last = 2000 },
+                lsp_progress = { duration_last = 2000 },
                 window = {
                     config = function()
                         local has_statusline = vim.o.laststatus > 0
@@ -95,7 +95,7 @@ return {
             sj.setup({
                 join = {
                     hooks_post = {
-                        sj.gen_hook.pad_brackets( { bracket = { "%b{}" } } )
+                        sj.gen_hook.pad_brackets({ brackets = { "%b{}" } })
                     }
                 }
             })
