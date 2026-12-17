@@ -18,6 +18,5 @@ return {
             })
         end
     },
-    { "nvim-ts-context-commentstring" },
     { "rainbow-delimiters.nvim", },
 }

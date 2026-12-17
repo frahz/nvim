@@ -28,19 +28,6 @@
       "revision": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
       "url": "https://github.com/neovim/nvim-lspconfig/archive/6658acf2ccc5234cc779207df69e0c82abb6b5f4.tar.gz",
       "hash": "sha256-7IMGECXlBc6icomhfLHE7F5yf/faQCVDVwqWwcHxWQI="
-    },
-    "plenary.nvim": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "nvim-lua",
-        "repo": "plenary.nvim"
-      },
-      "branch": "master",
-      "submodules": false,
-      "revision": "74b06c6c75e4eeb3108ec01852001636d85a932b",
-      "url": "https://github.com/nvim-lua/plenary.nvim/archive/74b06c6c75e4eeb3108ec01852001636d85a932b.tar.gz",
-      "hash": "sha256-nkfETDkPiE+Kd2BWYZijgUp9bP8RgFwRmvqJz2BMuq4="
     }
   },
   "version": 8

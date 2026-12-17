@@ -7,13 +7,6 @@ return {
         end
     },
     {
-        "mini.comment",
-        event = "DeferredUIEnter",
-        after = function()
-            require("mini.comment").setup()
-        end
-    },
-    {
         "mini.icons",
         lazy = false,
         priority = 1000,
